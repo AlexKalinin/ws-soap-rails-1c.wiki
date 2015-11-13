@@ -23,3 +23,4 @@
 
 ## Использованные библиотеки
 * https://github.com/inossidabile/wash_out - Библиотека WashOut
+* https://github.com/AlexKalinin/v8unpack -- для распаковки 1С .cf (файла конфигурации)
