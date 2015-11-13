@@ -12,5 +12,5 @@ Another my contacts and info about me, you can find out at [alexkalinin.pro](htt
 Проект [ws-soap-rails-1c](https://github.com/AlexKalinin/ws-soap-rails-1c) - это простой пример реализации веб-сервиса на RoR для 1С:Предприятие 8.Х. 
 
 ### Оглавление
-* [Структура проекта](ProjectStructure.md)
-* [Полезные ссылки, ресурсы](UsedResources.md)
+* [Структура проекта](ProjectStructure)
+* [Полезные ссылки, ресурсы](UsedResources)
