@@ -14,7 +14,7 @@
     * http://habrahabr.ru/post/148658/ - Использование внешних веб-сервисов в 1С на примере загрузки курсов валют
     * http://howknow1c.ru/programmirovanie-1c/ws-ssylki-1s.html  - WS-ссылки 1С
     * http://start1c.blogspot.com/2012/09/ws.html - WS-ссылки 1С
-* 1C - отправка файла через POST на сервер ([скачать](files/OnesSendFileWithPost.epf) пример)
+* 1C - отправка файла через POST на сервер ([скачать](files/OnesSendFileWithPost.epf) пример), взял [отсюда](http://forum.aeroion.ru/topic446.html)
 
 
 ## Полезные сервисы
